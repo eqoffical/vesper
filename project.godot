@@ -22,6 +22,7 @@ buses/default_bus_layout="uid://diuxlvfg8pl1i"
 [autoload]
 
 UISounds="*uid://b070bcycqyf87"
+FocusWings="*res://Autoload/focus_wings.gd"
 
 [display]
 
