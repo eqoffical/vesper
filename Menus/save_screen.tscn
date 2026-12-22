@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://62hdcekhgnjf"]
+
+[ext_resource type="Script" uid="uid://hknpdgmyxb87" path="res://Menus/save_screen.gd" id="1_40vj3"]
+
+[node name="SaveScreen" type="Control" unique_id=567683311]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_40vj3")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=645958085]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0005
+offset_top = -100.0
+offset_right = 299.9995
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Save1" type="Button" parent="HBoxContainer" unique_id=827203687]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "1"
+
+[node name="Save2" type="Button" parent="HBoxContainer" unique_id=198623919]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "2"
+
+[node name="Save3" type="Button" parent="HBoxContainer" unique_id=815509827]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "3"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=255825434]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -127.5
+offset_top = -58.0
+offset_right = 127.5
+offset_bottom = -27.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="BackToMenuButton" type="Button" parent="VBoxContainer" unique_id=1131518478]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+text = "Back"
