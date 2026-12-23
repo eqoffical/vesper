@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cvl87fmcavvds"
-path="res://.godot/imported/signal-2026-12-22-22-03-06-823.png-025d99f5ad97f2c80e93a389e14a6c8e.ctex"
+uid="uid://ce1q44jj0jovr"
+path="res://.godot/imported/left-wing.png-bff4a4222edadf407de9787fb6ef5e91.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/signal-2026-12-22-22-03-06-823.png"
-dest_files=["res://.godot/imported/signal-2026-12-22-22-03-06-823.png-025d99f5ad97f2c80e93a389e14a6c8e.ctex"]
+source_file="res://Assets/Sprites/left-wing.png"
+dest_files=["res://.godot/imported/left-wing.png-bff4a4222edadf407de9787fb6ef5e91.ctex"]
 
 [params]
 

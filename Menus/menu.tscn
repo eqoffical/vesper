@@ -6,7 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://cem6ma2woj4ot" path="res://Assets/Sprites/settings.png" id="4_h3048"]
 [ext_resource type="Texture2D" uid="uid://c4mejmgy5lqcv" path="res://Assets/Sprites/achievements.png" id="5_cyvgt"]
 [ext_resource type="Texture2D" uid="uid://1p1dn2fwwvgq" path="res://Assets/Sprites/exit.png" id="6_nhv1u"]
-[ext_resource type="Texture2D" uid="uid://cvl87fmcavvds" path="res://Assets/Sprites/signal-2026-12-22-22-03-06-823.png" id="7_h3048"]
+[ext_resource type="Texture2D" uid="uid://cwaikukf5g0kv" path="res://Assets/Sprites/background.png" id="7_h3048"]
 
 [node name="MainMenu" type="Control" unique_id=1512177609]
 layout_mode = 3
@@ -144,8 +144,7 @@ texture = ExtResource("6_nhv1u")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="Reference" type="TextureRect" parent="." unique_id=568316971]
-visible = false
+[node name="Background" type="TextureRect" parent="." unique_id=1267243202]
 z_index = -1
 layout_mode = 1
 anchors_preset = 15
@@ -153,4 +152,5 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 texture = ExtResource("7_h3048")
