@@ -1,7 +1,12 @@
 [gd_scene format=3 uid="uid://bchco76xx8eha"]
 
 [ext_resource type="Script" uid="uid://ctmvhc2ohw23y" path="res://Menus/menu.gd" id="1_d8l7s"]
+[ext_resource type="Texture2D" uid="uid://dun0yihv8guol" path="res://Assets/Sprites/play.png" id="3_ecop0"]
 [ext_resource type="Texture2D" uid="uid://dphl34yfhissb" path="res://Assets/Sprites/title.png" id="3_f371u"]
+[ext_resource type="Texture2D" uid="uid://cem6ma2woj4ot" path="res://Assets/Sprites/settings.png" id="4_h3048"]
+[ext_resource type="Texture2D" uid="uid://c4mejmgy5lqcv" path="res://Assets/Sprites/achievements.png" id="5_cyvgt"]
+[ext_resource type="Texture2D" uid="uid://1p1dn2fwwvgq" path="res://Assets/Sprites/exit.png" id="6_nhv1u"]
+[ext_resource type="Texture2D" uid="uid://cvl87fmcavvds" path="res://Assets/Sprites/signal-2026-12-22-22-03-06-823.png" id="7_h3048"]
 
 [node name="MainMenu" type="Control" unique_id=1512177609]
 layout_mode = 3
@@ -17,9 +22,9 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -240.0
-offset_right = 240.0
-offset_bottom = 300.0
+offset_left = -239.9996
+offset_right = 240.00037
+offset_bottom = 275.0
 grow_horizontal = 2
 texture = ExtResource("3_f371u")
 expand_mode = 1
@@ -32,33 +37,120 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -127.5
-offset_top = -32.0
-offset_right = 127.5
-offset_bottom = 32.0
+offset_left = -119.0
+offset_top = -54.5
+offset_right = 119.0
+offset_bottom = 125.5
 grow_horizontal = 2
 grow_vertical = 2
 
 [node name="PlayButton" type="Button" parent="VBoxContainer" unique_id=1570858829]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(58, 0)
 layout_mode = 2
+size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Play"
+icon_alignment = 1
+
+[node name="PlaySprite" type="TextureRect" parent="VBoxContainer/PlayButton" unique_id=1845650051]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -40.5
+offset_top = -18.9
+offset_right = 40.5
+offset_bottom = 30.099998
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_ecop0")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="SettingsButton" type="Button" parent="VBoxContainer" unique_id=776192588]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(93, 0)
 layout_mode = 2
+size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Settings"
+icon_alignment = 1
+
+[node name="SettingsSprite" type="TextureRect" parent="VBoxContainer/SettingsButton" unique_id=165428017]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.5
+offset_top = -14.4
+offset_right = 68.5
+offset_bottom = 27.599998
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_h3048")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="AchievementsButton" type="Button" parent="VBoxContainer" unique_id=837978231]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(156, 0)
 layout_mode = 2
+size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Achievements"
+icon_alignment = 1
+
+[node name="AchievementsSprite" type="TextureRect" parent="VBoxContainer/AchievementsButton" unique_id=77211391]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -117.0
+offset_top = -25.785
+offset_right = 117.0
+offset_bottom = 14.215
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_cyvgt")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="ExitButton" type="Button" parent="VBoxContainer" unique_id=1891866536]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(47, 0)
 layout_mode = 2
+size_flags_horizontal = 4
 size_flags_vertical = 3
-text = "Exit"
+icon_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/ExitButton" unique_id=257768614]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -39.0
+offset_top = -11.7
+offset_right = 39.0
+offset_bottom = 11.299938
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_nhv1u")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Reference" type="TextureRect" parent="." unique_id=568316971]
+visible = false
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_h3048")
